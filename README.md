@@ -291,3 +291,31 @@ tests do not prove that rooting, reset, or flashing works on a particular hub.
 The transport implementations are in `harmony_xmpp_root_shell.py` and
 `harmony_usb_bridge.py`. `SHA256SUMS.txt` records the distributed files; it is
 an integrity list, not a signed release.
+
+## License
+
+I license my original code and documentation in this repository, including
+earlier versions, under the [BSD Zero Clause License (0BSD)](LICENSE).
+
+You're completely free to use, modify, share or sell my code. If my work
+helped you build something, I'd appreciate a mention in your project, but
+it's entirely optional.
+
+Seeing projects like [Harmony-NG](https://github.com/iranl/harmony-ng) grow
+out of this work is exactly why I shared it in the first place.
+
+### Third-party software
+
+The bundled `dropbearmulti` binary contains [Dropbear 2025.89](licenses/Dropbear.txt)
+and statically links uClibc-ng 1.0.24. The library and its use are covered
+by the [GNU Lesser General Public License, version 2.1 or later](licenses/LGPL-2.1.txt).
+These components retain their own licenses.
+
+The [Dropbear source](https://sources.buildroot.net/dropbear/dropbear-2025.89.tar.bz2),
+[uClibc-ng source](https://sources.buildroot.net/uClibc-ng-1.0.24.tar.xz),
+[Bootlin toolchain manifest](https://toolchains.bootlin.com/downloads/releases/toolchains/mips32/summaries/mips32--uclibc--stable-2017.05-toolchains-1-1.csv)
+and [Buildroot package files](https://github.com/bootlin/buildroot-toolchains/tree/2017.05-toolchains-1/package/uclibc)
+identify the upstream releases and library configuration. See section 6 of
+the LGPL for the source and relinking requirements when redistributing the
+binary. These links do not by themselves provide a complete source and
+relinking package for the prebuilt binary.
